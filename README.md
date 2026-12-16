@@ -36,7 +36,7 @@ RemoteCommander is a native macOS app that lets ChatGPT in a web browser run she
 
 ## Download and installation
 
-Download `RemoteCommander.zip` from [GitHub Releases](https://github.com/faridparsa/gpt-mac-bridge/releases/latest), unzip it, and move `RemoteCommander.app` into `/Applications`.
+Download `RemoteCommander.zip` from [GitHub Releases](https://github.com/faridparsa/remoteCommander/releases/latest), unzip it, and move `RemoteCommander.app` into `/Applications`.
 
 Because the app is not notarized for the Mac App Store, macOS Gatekeeper may show an unidentified developer warning on first launch. To open it, right-click (or Control-click) `RemoteCommander.app`, select Open, and confirm in the dialog. You can also clear the quarantine flag in Terminal:
 
@@ -49,8 +49,8 @@ xattr -cr /Applications/RemoteCommander.app
 RemoteCommander requires macOS 14.0+ and the Swift 6 toolchain or Xcode Command Line Tools.
 
 ```bash
-git clone https://github.com/faridparsa/gpt-mac-bridge.git
-cd gpt-mac-bridge
+git clone https://github.com/faridparsa/remoteCommander.git
+cd remoteCommander
 bash scripts/build.sh
 open RemoteCommander.app
 ```
